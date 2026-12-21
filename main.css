@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Bitcount Grid Double', monospace;
+  background-color: #93B48B;
+  color: #ffffff;
+  padding: 16px;
+  min-height: 100vh;
+  text-align: center;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 20px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
