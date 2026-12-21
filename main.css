@@ -6,7 +6,7 @@
 
 body {
   font-family: 'Bitcount Grid Double', monospace;
-  background-color: #93B48B;
+  background-color: #33312E;
   color: #ffffff;
   padding: 16px;
   min-height: 100vh;
@@ -16,7 +16,7 @@ body {
 #tree {
     position: relative;
     width: fit-content;
-    margin: 20px auto;
+    margin: 16px auto;
 }
  
 #treeImage {
@@ -27,12 +27,14 @@ body {
 }
 
 #tree.placing {
-    outline: 3px dashed gold;
+    outline: 3px dashed rgb(255, 0, 0);
 }
 
 .outline {
     background: transparent;
     color: inherit;
+    border-radius: 10px;
+    border: 5px solid rgb(217, 217, 217);
 }
 
 .gift {
@@ -47,4 +49,39 @@ body {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+#hangButton {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'bitcount grid double', monospace;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
 }
